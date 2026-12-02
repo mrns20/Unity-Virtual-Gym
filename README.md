@@ -1,4 +1,4 @@
-# Virtual Gym – A Unity-Based Fitness Experience
+# Virtual Gym 
 
 https://www.dropbox.com/scl/fi/k87wa5tfheiouq4hhiaaq/final_project_2024.zip?rlkey=5fn763wgbnvdxia7wtzxlb2sm&st=idfrmoml&dl=0
 
@@ -12,25 +12,25 @@ This project was a collaborative effort, focusing on delivering an engaging and 
 
 ### Key Features
 
-✅ 3D Gym Environment – A virtual gym space with workout stations.
+- 3D Gym Environment – A virtual gym space with workout stations.
 
-✅ Custom Workout Plans – Player can select and follow predefined exercises with the help on an existing trainer .
+- Custom Workout Plans – Player can select and follow predefined exercises with the help on an existing trainer .
 
-✅ Nutrition Plan - Player can interact with an nutritionist.
+- Nutrition Plan - Player can interact with an nutritionist.
 
-✅ Exercise Interactions – Engage with gym equipment like treadmills, dumbbells, multi-purpose machinery etc.
+- Exercise Interactions – Engage with gym equipment like treadmills, dumbbells, multi-purpose machinery etc.
 
-✅ Character Animation & Physics – Smooth and natural player movement.
+- Character Animation & Physics – Smooth and natural player movement.
 
-✅ Progress Tracking – Tracks workout stats such as points and duration of training.
+- Progress Tracking – Tracks workout stats such as points and duration of training.
 
-✅ Store - A place where the player can buy stuff using his points(money) gained by training.
+- Store - A place where the player can buy stuff using his points(money) gained by training.
 
 ---
 
 ## Installation & Setup
 
-🔹 Prerequisites
+~ Prerequisites
 
 Make sure you have the following installed before running the project:
 
